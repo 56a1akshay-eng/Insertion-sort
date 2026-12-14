@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+void insertion_sort(int arr[],int n){
+int key;
+//key is an variable declared to store the value of arr at ith index
+//we start for loop from 1 st index in order to compare it with previous index using j
+for(int i=1;i<n;i++){
+//for loop is used to store key values from array and get the j values
+   key=arr[i];
+   int j=i-1;
+while(j>=0&&arr[j]>key){
+//the while loop is used to compare all j values with key in order to check whole array from start
+    arr[j+1]=arr[j]
+    j--
+}
+}
+}
